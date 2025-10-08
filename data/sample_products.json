@@ -1,0 +1,53 @@
+[
+  {
+    "id": 1,
+    "title": "Handmade Madhubani Painting",
+    "categoryId": 4,
+    "subcategory": "Paintings",
+    "priceINR": 1500,
+    "material": "Paper & Natural Ink",
+    "region": "Bihar",
+    "styleTags": ["Traditional", "Folk Art"],
+    "occasionTags": ["Home Decor", "Gift"],
+    "sellerType": "Artisan",
+    "rating": 4.8,
+    "inStock": true,
+    "madeInIndia": true,
+    "images": [],
+    "description": "A colorful Madhubani painting by local artisans."
+  },
+  {
+    "id": 2,
+    "title": "Cotton Handloom Saree",
+    "categoryId": 2,
+    "subcategory": "Women",
+    "priceINR": 2500,
+    "material": "Cotton",
+    "region": "West Bengal",
+    "styleTags": ["Traditional", "Handwoven"],
+    "occasionTags": ["Festive", "Wedding"],
+    "sellerType": "Shop",
+    "rating": 4.5,
+    "inStock": true,
+    "madeInIndia": true,
+    "images": [],
+    "description": "Soft cotton saree, handloom from Bengal."
+  },
+  {
+    "id": 3,
+    "title": "Terracotta Candle Holder",
+    "categoryId": 6,
+    "subcategory": "Terracotta & Clay Art",
+    "priceINR": 450,
+    "material": "Clay",
+    "region": "Rajasthan",
+    "styleTags": ["Rustic", "Handmade"],
+    "occasionTags": ["Home Decor", "Gift"],
+    "sellerType": "Artisan",
+    "rating": 4.7,
+    "inStock": true,
+    "madeInIndia": true,
+    "images": [],
+    "description": "Eco-friendly handmade terracotta candle holder."
+  }
+]

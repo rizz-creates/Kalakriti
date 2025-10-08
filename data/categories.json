@@ -1,0 +1,78 @@
+[
+  {
+    "id": 1,
+    "name": "Home & Living",
+    "subcategories": [
+      "Wall Art",
+      "Furniture",
+      "Bedding & Cushions",
+      "Kitchen & Dining",
+      "Fragrance & Candles",
+      "Planters & Garden Decor"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Clothing & Apparel",
+    "subcategories": [
+      "Women",
+      "Men",
+      "Kids",
+      "Unisex"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Jewelry & Accessories",
+    "subcategories": [
+      "Earrings",
+      "Necklaces & Pendants",
+      "Bangles & Bracelets",
+      "Rings",
+      "Anklets",
+      "Hair Accessories"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Art & Collectibles",
+    "subcategories": [
+      "Paintings",
+      "Prints & Digital Art",
+      "Sculptures",
+      "Custom Portraits",
+      "Calligraphy & Typography"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Gifts & Festive",
+    "subcategories": [
+      "Personalized Gifts",
+      "Festive Hampers",
+      "Wedding Favors & Invitations"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Indian Heritage & Handicrafts",
+    "subcategories": [
+      "Terracotta & Clay Art",
+      "Brass & Metal Craft",
+      "Wood Carving",
+      "Handloom Textiles",
+      "Bamboo & Cane Crafts"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Natural & Organic Products",
+    "subcategories": [
+      "Herbal Skincare",
+      "Organic Soaps",
+      "Attars & Perfumes",
+      "Candles",
+      "Ayurvedic Products"
+    ]
+  }
+]
